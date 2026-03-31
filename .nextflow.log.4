@@ -1,0 +1,75 @@
+Mar-31 00:35:17.822 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf --sam /data/classes/csic_bioinf01/users/bcbinf_cabreral/dia9/nf/2-Align/WT.sam
+Mar-31 00:35:17.952 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.4
+Mar-31 00:35:17.978 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/data/classes/csic_bioinf01/users/bcbinf_cabreral/.nextflow/plugins; core-plugins: nf-amazon@3.4.4,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.5,nf-k8s@1.2.2,nf-tower@1.17.5,nf-wave@1.16.1
+Mar-31 00:35:18.002 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Mar-31 00:35:18.003 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Mar-31 00:35:18.006 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Mar-31 00:35:18.021 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Mar-31 00:35:18.153 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Mar-31 00:35:18.239 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Mar-31 00:35:18.239 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Mar-31 00:35:18.256 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /data/classes/csic_bioinf01/users/bcbinf_cabreral/.nextflow/secrets/store.json
+Mar-31 00:35:18.268 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@dca2615] - activable => nextflow.secret.LocalSecretsProvider@dca2615
+Mar-31 00:35:18.270 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Mar-31 00:35:18.286 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [marvelous_mccarthy] DSL2 - revision: 3a5e97eb49
+Mar-31 00:35:18.377 [main] DEBUG nextflow.Session - Session UUID: 043435a5-8591-439e-8cb4-bb334a5a0a44
+Mar-31 00:35:18.377 [main] DEBUG nextflow.Session - Run name: marvelous_mccarthy
+Mar-31 00:35:18.378 [main] DEBUG nextflow.Session - Executor pool size: 256
+Mar-31 00:35:18.388 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Mar-31 00:35:18.394 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=768; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-31 00:35:18.420 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.4 build 11173
+  Created: 10-02-2026 15:17 UTC 
+  System: Linux 5.15.0-170-generic
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.18-internal+0-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 1637028@salvia [127.0.1.1]
+  CPUs: 256 - Mem: 503.7 GB (132.2 GB) - Swap: 8 GB (4.1 GB)
+Mar-31 00:35:18.453 [main] DEBUG nextflow.Session - Work-dir: /data/classes/csic_bioinf01/users/bcbinf_cabreral/proyecto-sam/work [ext2/ext3]
+Mar-31 00:35:18.566 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Mar-31 00:35:18.589 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Mar-31 00:35:18.598 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Mar-31 00:35:18.710 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Mar-31 00:35:18.732 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 257; maxThreads: 1000
+Mar-31 00:35:18.869 [main] DEBUG nextflow.Session - Session start
+Mar-31 00:35:19.858 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Mar-31 00:35:20.084 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 00:35:20.085 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 00:35:20.103 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Mar-31 00:35:20.117 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=256; memory=503.7 GB; capacity=256; pollInterval=100ms; dumpInterval=5m
+Mar-31 00:35:20.122 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Mar-31 00:35:20.186 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'analyze_sam': maxForks=0; fair=false; array=0
+Mar-31 00:35:20.273 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: analyze_sam
+Mar-31 00:35:20.277 [main] DEBUG nextflow.Session - Igniting dataflow network (2)
+Mar-31 00:35:20.287 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > analyze_sam
+Mar-31 00:35:20.289 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_5b12cc26766c6b38: /data/classes/csic_bioinf01/users/bcbinf_cabreral/proyecto-sam/main.nf
+Mar-31 00:35:20.289 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Mar-31 00:35:20.289 [main] DEBUG nextflow.Session - Session await
+Mar-31 00:35:20.291 [PathVisitor-1] ERROR nextflow.Channel - /data/classes/csic_bioinf01/users/bcbinf_cabreral/dia9/nf/2-Align/WT.sam
+java.nio.file.NoSuchFileException: /data/classes/csic_bioinf01/users/bcbinf_cabreral/dia9/nf/2-Align/WT.sam
+	at nextflow.file.FileHelper.checkIfExists(FileHelper.groovy:1112)
+	at nextflow.file.PathVisitor.applyGlobPattern0(PathVisitor.groovy:121)
+	at nextflow.file.PathVisitor.apply(PathVisitor.groovy:69)
+	at nextflow.file.PathVisitor$_applyAsync_closure1.doCall(PathVisitor.groovy:78)
+	at nextflow.file.PathVisitor$_applyAsync_closure1.call(PathVisitor.groovy)
+	at groovy.lang.Closure.run(Closure.java:505)
+	at java.base/java.util.concurrent.CompletableFuture$UniRun.tryFire(CompletableFuture.java:787)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Mar-31 00:35:20.323 [PathVisitor-1] DEBUG nextflow.Session - Session aborted -- Cause: /data/classes/csic_bioinf01/users/bcbinf_cabreral/dia9/nf/2-Align/WT.sam
+Mar-31 00:35:20.333 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Mar-31 00:35:20.345 [PathVisitor-1] DEBUG nextflow.Session - The following nodes are still active:
+[process] analyze_sam
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: sam_file
+  port 1: (cntrl) -     ; channel: $
+
+Mar-31 00:35:20.354 [PathVisitor-1] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+Mar-31 00:35:20.536 [main] DEBUG nextflow.Session - Session await > all processes finished
+Mar-31 00:35:20.536 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Mar-31 00:35:20.537 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+Mar-31 00:35:20.548 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Mar-31 00:35:20.580 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
