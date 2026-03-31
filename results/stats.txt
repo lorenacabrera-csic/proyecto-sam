@@ -1,8 +1,0 @@
-           Análisis SAM: WT.sam            
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
-┃ Descripción                 ┃ Resultado ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
-│ Total de lecturas alineadas │ 29190182  │
-│ Lecturas con MAPQ = 60      │ 16489015  │
-│ Porcentaje                  │ 56.5%     │
-└─────────────────────────────┴───────────┘
